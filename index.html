@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Jain - Portfolio</title>
+    <style>
+        /* ===== Base Reset ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        body {
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+}
+body {
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #79c9d5, #f7bace);
+}
+
+        /* ===== Links ===== */
+        a {
+            text-decoration: none;
+            color: #0077cc;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: #ff8c00;
+        }
+
+        /* ===== Container ===== */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        /* ===== Header ===== */
+        header {
+            background: linear-gradient(135deg, #ff6a00, #ee0979);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            border-radius: 0;
+            /* No slant or half circle */
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            color: white;
+            font-weight: 500;
+        }
+
+        header nav a:hover {
+            color: #ffd700;
+        }
+
+        /* ===== Sections ===== */
+        section {
+            padding: 60px 20px;
+            background-color: white;
+            margin: 40px 0;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* About Me */
+        #about {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: #333;
+        }
+
+        #about p {
+            margin-bottom: 15px;
+
+        }
+
+        /* Skills */
+
+        #skills {
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+            color: #333;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-box {
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: bold;
+            color: white;
+            background: #0077cc;
+            transition: all 0.3s ease;
+        }
+
+        .skill-box:hover {
+            background: #005fa3;
+            transform: scale(1.05);
+        }
+
+        /* Projects */
+        #projects {
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            color: #333;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            padding: 20px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #0077cc;
+            color: white;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #005fa3;
+        }
+
+        /* ===== Internship ===== */
+
+#internship {
+    background: linear-gradient(135deg, #00c6ff, #90b4df, #00c6ff);
+    color: black;
+}        
+/* #internship {
+    background: linear-gradient(135deg, #fddb92, #d1fdff);
+    color: #333;
+} */
+
+.intern-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.intern-card {
+    background: rgba(255,255,255,0.25);
+    padding: 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.intern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.intern-card ul {
+    margin-top: 10px;
+    padding-left: 18px;
+}
+
+        /* ===== Education ===== */
+
+        #education {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4);
+    color: #333;
+}
+
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.edu-card {
+    background: rgba(255,255,255,0.25);
+    padding: 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.edu-card span {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 5px 10px;
+    background: #0077cc;
+    color: white;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+        /* Certifications */
+        #certifications {
+            background: linear-gradient(135deg, #84fab0, #8fd3f4);
+            color: #333;
+        }
+
+        .certifications ul {
+            list-style: disc inside;
+            margin-top: 15px;
+        }
+
+        .certifications li {
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        #contact {
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            color: #333;
+        }
+
+        #contact p {
+            margin-bottom: 10px;
+        }
+
+        .edu-card, .intern-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: inherit;
+}
+
+        .edu-card:hover, .intern-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0077cc;
+            color: white;
+            border-radius: 0;
+            /* Simple footer */
+        }
+
+        .footer-links a {
+            color: #ffffff;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .skill-box {
+                font-size: 1rem;
+                padding: 15px;
+            }
+        }
+
+        section {
+    padding: 50px 20px;   
+    margin: 10px 0;       
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Khushi Jain</h1>
+
+            
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#internship">Internships</a>
+                <a href="#education">Education</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Me -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+
+                MCA Graduate with internship experience in frontend web development and data analysis. Skilled in HTML,
+                CSS, JavaScript, Python, Java, and SQL. Seeking an entry-level Software Developer, Web Developer, or
+                Data Analyst role as an immediate joiner.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-box">Java</div>
+                <div class="skill-box">Python </div>
+                <div class="skill-box">HTML</div>
+                <div class="skill-box">CSS</div>
+                <div class="skill-box">JavaScript</div>
+                <div class="skill-box">MySQL</div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>E-Shopping Website</h3>
+                    <p></p>
+                    <a href="https://e-shopping-website-pss4.vercel.app/" class="btn">View Project</a>
+                    <!-- <a href="https://e-shopping-website-ly2vqg1mw-khushi-jain-s-projects.vercel.app" class="btn">View Project</a> -->
+                </div>
+                <div class="project-card">
+                    <h3>Expense Tracker Project</h3>
+                    <p></p>
+                    <a href="https://personal-expense-tracker-two-zeta.vercel.app/" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>To-Do-List</h3>
+                    <p></p>
+                    <a href="https://to-do-list-rq5d.vercel.app/" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Play store app analysis</h3>
+                    <p></p>
+                    <a href="https://playstore-analysis-tdc2gkyfrhshidqx5jonyz.streamlit.app/"class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+        </section>
+
+
+        <section id="internship">
+    <div class="container">
+        <h2>Internship</h2>
+
+        <div class="intern-grid">
+
+            <div class="intern-card">
+                <h3>Frontend Web Developer Intern</h3>
+                <p>Codetech It Solutions</p>
+                
+
+                <ul>
+                    <li>Developed responsive UI using HTML, CSS, JavaScript</li>
+                    <li>Worked on real-time web projects</li>
+                    <li>Improved user experience and page design</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <section id="education">
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="edu-grid">
+
+            <div class="edu-card">
+                <h3>MCA</h3>
+                <p>ABES Engineering College</p>
+                <p>2024 - 2026</p>
+                <span>81%</span>
+            </div>
+
+            <div class="edu-card">
+            
+                <h3> BCA</h3>
+                <p>Maa Shakumbhari University</p>
+                <p>2021 - 2024</p>
+                <span>72%</span>
+            </div>
+
+            <div class="edu-card">
+                <h3>12th</h3>
+                <p>SD Public School</p>
+                <p>2020- 2021</p>
+                <span>80%</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Certifications -->
+
+
+ <section id="certifications">
+    <div class="container certifications">
+        <h2>Certifications</h2>
+
+        <div class="intern-grid">
+
+            <div class="intern-card">
+                <h3><a href="https://drive.google.com/file/d/1rrApF1tNVobdmE0AqWfMFtThtUZQD5vE/view?usp=drive_link"
+                        target="_blank">Python Essentials – Cisco Networking Academy</a></h3>
+                
+                
+            </div>
+             <div class="intern-card">
+                <h3><a href="https://drive.google.com/file/d/1BK51zCo2DhNmSyFBaCRuumyvDccuUEHE/view?usp=drive_link"
+                        target="_blank">Frontend Web Development -
+                        Internship</a></h3>
+                
+            </div>
+             <div class="intern-card">
+                <h3><a href="https://drive.google.com/file/d/1ix-MVl_N_Exps2TJ6KMyTw8_SShmAShk/view?usp=drive_link"
+                        target="_blank">Single Page Website -
+                        Project Completion Certificate</a></h3>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>I am actively seeking entry-level opportunities and am available to join immediately. Feel free to contact me via email or phone.
+</p>
+            <p>Email: <a href="mailto:khushijain1288@gmail.com">khushijain1288@gmail.com</a></p>
+            <p>Phone: +91- 8791429621</p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><h1>Khushi Jain</h1></p>
+            <!-- <p> Khushi Jain </p> -->
+
+            <p class="footer-links">
+                <a href="https://github.com/khushi313" target="_blank">GitHub</a> |
+                <a href="https://linkedin.com/in/Jain-khushi7" target="_blank">LinkedIn</a>
+            </p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
